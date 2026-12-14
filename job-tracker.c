@@ -18,5 +18,12 @@ int main (void) {
         default:
         printf("Invalid Choice\n");
     }
+    char Name_of_Client [50];
+     while (getchar() != '\n')
+        ;
+
+    printf("Enter the client's name:\n");
+    fgets(Name_of_Client, sizeof(Name_of_Client), stdin);
+    printf("Client: [%s]\n", Name_of_Client);
     return 0;
 }
